@@ -1,0 +1,22 @@
+LOAN ELIGIBILITY & EMI ANALYSIS
+===============================
+
+Monthly Income: ₹30000.00
+Existing EMI: ₹10000.00
+Loan Amount: ₹800000.00
+Interest Rate: 12.0%
+Loan Tenure: 5 years
+Credit Score: 620
+
+Monthly EMI: ₹17795.56
+Total Interest: ₹267733.49
+Total Repayment: ₹1067733.49
+Interest Burden: 25.07%
+DTI Ratio: 92.65%
+
+Loan Status: Not Eligible
+Risk Level: High Risk
+EMI Status: High EMI Burden
+Recommendation: Consider reducing the loan amount or existing debt before applying.
+
+Maximum Affordable EMI: ₹-1000.00
